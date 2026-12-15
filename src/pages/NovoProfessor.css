@@ -1,0 +1,40 @@
+.pagina-novo-professor {    
+    padding: 30px; 
+} 
+
+.pagina-novo-professor h1 {    
+    margin-bottom: 25px;    
+    color: #1c7c04; 
+} 
+
+.campo-formulario {    
+    display: flex;    
+    flex-direction: column;    
+    margin-bottom: 20px;    
+    max-width: 500px; 
+} 
+
+.campo-formulario label {    
+    margin-bottom: 8px;    
+    font-weight: bold; 
+} 
+
+.campo-formulario input {    
+    padding: 12px;    
+    border: 1px solid #197740;    
+    border-radius: 5px;    
+    font-size: 15px; 
+}
+
+.pagina-novo-professor button {    
+    padding: 12px 25px;    
+    background-color: #2c5e29;    
+    color: white;    
+    border: none;    
+    border-radius: 5px;    
+    cursor: pointer; 
+} 
+
+.pagina-novo-professor button:hover {    
+     background-color: #23684b;
+}
